@@ -15,6 +15,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - drop coverage of Drupal 10.3.x
 - drop coverage of Drupal 10.4.x
 
+### Changed
+- ci: use the upgrade-status:analyze command name
+
 ## [3.1.0] - 2025-03-21
 ### Added
 - add official support of drupal 10.4
